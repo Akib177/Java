@@ -1,0 +1,7 @@
+
+Napa;101;10;35
+Napa Extra;102;15;35
+Tafnil;103;10;25
+Thairin 25 mg;104;25;28
+Thairin 50 mg;105;20;27
+Thairin 15 mg;106;22;26
